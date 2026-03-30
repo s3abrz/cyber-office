@@ -1,3 +1,6 @@
+
+<img width="1915" height="904" alt="Screenshot_47" src="https://github.com/user-attachments/assets/5b920f1a-2f0f-4615-9a16-a41e24bb0dfb" />
+
 # Cyber Office - OpenCode Agent Visualization
 
 <p align="center">
